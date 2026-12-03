@@ -1,0 +1,4 @@
+out/
+tp/
+*.log
+*.json
